@@ -10,4 +10,4 @@ This is main page! The book of contents (all the information of this mod) is lis
 * ![tin](https://github.com/user-attachments/assets/16451190-a188-46a9-ad98-b1c5f0a7bbf9) [Tin](https://github.com/Cannon-Kid/Content-Galore-Mindustry/wiki/Tin)
 
 ### Blocks:
-* ![foil](https://github.com/user-attachments/assets/45942116-25bf-4ef0-803b-1ea825624361) Foil
+* ![foil](https://github.com/user-attachments/assets/45942116-25bf-4ef0-803b-1ea825624361) [Foil](https://github.com/Cannon-Kid/Content-Galore-Mindustry/wiki/Foil)
