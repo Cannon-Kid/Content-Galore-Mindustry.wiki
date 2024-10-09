@@ -6,6 +6,10 @@ Cadmium is a soft, kind of hard, natural earth metal that exists on Earth. This 
 ## In-Game Stats
 Cadmium has 0% in all qualities. Cadmium is usually used in advanced power-based things.
 
+Cadmium is created from:
+
+Cadmium is used to build:
+
 ## Cadmium's Description
 >"Used in power-related things, as well as metal coating, alloys, and pigments."
 
