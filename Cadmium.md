@@ -1,4 +1,6 @@
 # Cadmium
+![cadmium](https://github.com/user-attachments/assets/1d1c625c-66f4-41e2-9f13-133ddcafff5d)
+
 Cadmium is a soft, kind of hard, natural earth metal that exists on Earth. This item is the first ever thing created in Content Galore. It was even the first logo of Content Galore, until Foil took over. It is generally used in batteries and the like. It is also used as metal coating, to make metal more conductible. It is used in alloys too. Lastly, it is used for pigments.
 
 ## In-Game Stats
