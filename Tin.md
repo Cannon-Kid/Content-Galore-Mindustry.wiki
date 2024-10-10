@@ -9,7 +9,7 @@ Tin has 0% in all qualities. However, despite that, tin is usually used in a lot
 Tin is created from:
 
 Tin is used to build:
-* Foil
+* [Foil](https://github.com/Cannon-Kid/Content-Galore-Mindustry/wiki/Foil)
 
 ## Tin's Description
 >"Used to coat other metals, stopping corrosion. It can also make metals superconductable."
