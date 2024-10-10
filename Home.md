@@ -6,8 +6,9 @@ This is main page! The book of contents (all the information of this mod) is lis
 ## Book:
 
 ### Items:
-* ![cadmium](https://github.com/user-attachments/assets/a7398598-1253-474e-8d8b-13b3f70aa942) [Cadmium](https://github.com/Cannon-Kid/Content-Galore-Mindustry/wiki/Cadmium)
-* ![tin](https://github.com/user-attachments/assets/16451190-a188-46a9-ad98-b1c5f0a7bbf9) [Tin](https://github.com/Cannon-Kid/Content-Galore-Mindustry/wiki/Tin)
+* ![image](https://github.com/user-attachments/assets/5c3aebb8-fe8d-4db2-8678-507ab0bec328) [Cadmium](https://github.com/Cannon-Kid/Content-Galore-Mindustry/wiki/Cadmium)
+* ![image](https://github.com/user-attachments/assets/736c83df-b860-4079-b012-eb1cb0e2b975) [Tin](https://github.com/Cannon-Kid/Content-Galore-Mindustry/wiki/Tin)
 
 ### Blocks:
-* ![foil](https://github.com/user-attachments/assets/45942116-25bf-4ef0-803b-1ea825624361) [Foil](https://github.com/Cannon-Kid/Content-Galore-Mindustry/wiki/Foil)
+* ![image](https://github.com/user-attachments/assets/b92aa2f3-05cd-48d4-b9f4-03f89d0a9eaa) [Foil](https://github.com/Cannon-Kid/Content-Galore-Mindustry/wiki/Foil)
+* ![image](https://github.com/user-attachments/assets/602b211a-5d66-4c14-8a0b-4b19f57ade3f) Jaws
