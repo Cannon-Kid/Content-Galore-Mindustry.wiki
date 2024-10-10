@@ -11,4 +11,5 @@ This is main page! The book of contents (all the information of this mod) is lis
 
 ### Blocks:
 * ![image](https://github.com/user-attachments/assets/b92aa2f3-05cd-48d4-b9f4-03f89d0a9eaa) [Foil](https://github.com/Cannon-Kid/Content-Galore-Mindustry/wiki/Foil)
+* ![image](https://github.com/user-attachments/assets/1b1ce21a-8460-4062-a56e-25ad4fb4d895) Tin Modeler
 * ![image](https://github.com/user-attachments/assets/602b211a-5d66-4c14-8a0b-4b19f57ade3f) Jaws
